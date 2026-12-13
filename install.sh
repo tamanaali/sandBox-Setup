@@ -2,7 +2,7 @@ USERNAME="tamanaali"
 REPONAME="sandBox-Setup"
 USEREMAIL="tamanaali525@gmail.com"
 NAME="tamanaali"
-REPOS=("holbertonschool-shell" "holbertonschool-github-flow" "holbertonschool-low_level_programming" "holbertonschool-printf")
+REPOS=("holbertonschool-shell" "holbertonschool-github-flow" "holbertonschool-low_level_programming")
 
 echo "hello getting bashrc";
 if [[ -f ~/.bashrc ]]; then
